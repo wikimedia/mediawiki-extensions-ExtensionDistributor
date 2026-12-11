@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+extdistrepos-summary": "El torna l’elenco dei archivi suportà da ExtensionDistributor",
+	"apihelp-query+extdistrepos-example-1": "Ełenca i archivi",
+	"apihelp-query+extdistbranches-summary": "El torna l’elenco dei rami de un archivio suportà da ExtensionDistributor",
+	"apihelp-query+extdistbranches-param-skins": "Temi gràfeghi de cui otèner i rami",
+	"apihelp-query+extdistbranches-param-exts": "Estension de cui otèner i rami",
+	"apihelp-query+extdistbranches-example-1": "Otien i rami par l’estension ExtensionDistributor"
+}
