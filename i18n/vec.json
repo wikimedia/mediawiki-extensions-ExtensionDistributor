@@ -3,20 +3,39 @@
 		"authors": [
 			"Candalua",
 			"Fierodelveneto",
-			"Reedy"
+			"Reedy",
+			"Vajotwo"
 		]
 	},
 	"extensiondistributor": "Descarga na estension MediaWiki",
+	"skindistributor": "Descàrega un tema gràfego MediaWiki",
 	"extensiondistributor-desc": "Estension par distribuir archivi snapshot de le estension",
-	"extdist-not-configured": "Par piaser configura $wgExtDistList e $wgExtDistAPIConfig",
+	"extdist-not-configured": "Configura <code>$wgExtDistAPIConfig</code>.",
+	"extdist-list-missing-extensions": "Inposìbiłe recuperar l’elenco de łe estension!",
+	"extdist-list-missing-skins": "Inposìbiłe recuperar l’elenco dei temi gràfeghi!",
 	"extdist-no-such-extensions": "L'estension \"$1\" no la esiste",
+	"extdist-no-such-skins": "No eziste un tema gràfego «$1».",
 	"extdist-no-such-version-extensions": "L'estension \"$1\" no la esiste in te la version \"$2\".",
+	"extdist-no-such-version-skins": "El tema gràfego «$1» no’l eziste inte ła version «$2».",
 	"extdist-choose-extensions": "Siegli quala estension te voli descargar:",
+	"extdist-choose-skins": "Sełesiona el tema gràfego che te vol descargar:",
 	"extdist-submit-extension": "Sèvita",
 	"extdist-choose-version-extensions": "Te sì drio descargar l'estension <b>$1</b>.\n\nSelessiona la to version de MediaWiki.\n\nTante estension le va su più version de MediaWiki, quindi se la to version de MediaWiki no la xe qua o se te serve le ultime funsion de l'estension, próa a doparar la version corente.",
+	"extdist-choose-version-skins": "Te sì drio descargar el tema gràfego <b>$1</b>.\n\nSełesiona ła to version de MediaWiki.\n\nŁa major parte dei temi gràfeghi i funsiona co pì version de MediaWiki, donca se ła to version de MediaWiki no ła xe qua, o se te serve łe funsionałità pì resenti del tema gràfego, prova a doparar ła version corente.",
 	"extdist-no-versions-extensions": "L'estension che ti gà sielto ($1) no la xe disponibile in nissuna version!",
+	"extdist-no-versions-skins": "El tema gràfego sełesionà ($1) no’l xe disponìbiłe in nissuna version!",
 	"extdist-submit-version": "Sèvita",
-	"extdist-created-extensions": "Na istantanea de la version <b>$2</b> de l'estension <b>$1</b> par MediaWiki <b>$3</b> la xe stà creà. El scaricamento el dovarìa partir da solo fra 5 secondi.\n\nL'URL par sta istantanea el xe:\n:$4\nEl pode vegner doparà par descargar de boto dal server, ma no stà zontarlo ai Preferiti parché el contenuto no'l vegnarà mia ajornà e el colegamento el podarìa in futuro èssar cavà.\n\nL'archivio tar el dovarìa vegner estrato in te la to cartèla de le estension. Par esenpio, su de un sistema operativo de tipo unix:\n\n<pre>\ntar -xzf $5 -C /var/www/mediawiki/extensions\n</pre>\n\nSu Windows te podi doparar [http://www.7-zip.org/ 7-zip] par estrarre i file.\n\nSe la to wiki la se cata su de un server remoto, estrai i file in te na cartèla tenporanea sul to computer locale e in seguito carga '''tuti quanti''' i file estrati in te la cartèla de le estension sul server.\n\nDopo che ti gà estrato i file, te gavarè bisogno de registrar l'estension in LocalSettings.php. El manual de l'estension el dovarìa contegner le istrussion su come far.\n\nSe ti gà qualche domanda riguardo el sistema de distribussion de sta estension, varda [[Extension talk:ExtensionDistributor]].",
+	"extdist-created-extensions": "Xe stà creà na istantànea de ła version <b>$2</b> de l’estension <b>$1</b> par MediaWiki <b>$3</b>. El to descargamento el dovarìa tacar in automàtego fra 5 secondi.\n\nL’URL par sta istantànea el xe:\n:$4\nTe połi doparar sto łigamento par descargar l’estension su cualsiasi conputer, ma no zontarlo ai preferìi, parché el so contegnùo no’l vegnarà ajornà e el podarìa èsar cançełà pì vanti.\n\nTe dovarìsi estrar el contegnùo de l’archivio tar inte ła carteła extensions de ła to instałasion MediaWiki. Par ezénpio, su un sistema de tipo Unix:\n\n<pre>\ntar -xzf $5 -C /var/www/mediawiki/extensions\n</pre>\n\nSu Windows, te połi doparar [http://www.7-zip.org/ 7-zip] par estrar i file.\n\nSe ła to wiki ła xe su un server remoto, estrai i file inte na carteła tenporànea sul to conputer locałe e po carega '''tuti''' i file estrati inte ła carteła extensions sul server.\n\nDopo aver estrato i file, te gavarè da rejestrar l’estension in LocalSettings.php. Ła documentasion de l’estension ła dovarìa gaver łe istrusion su come far.\n\nSe te ghe domande su sto sistema de distribusion de łe estension, va su [[Extension talk:ExtensionDistributor]].",
+	"extdist-created-skins": "Xe stà creà na istantànea de ła version <b>$2</b> del tema gràfego <b>$1</b> par MediaWiki <b>$3</b>. El to descargamento el dovarìa tacar in automàtego fra 5 secondi.\n\nL’URL par sta istantànea el xe:\n:$4\nTe połi doparar sto łigamento par descargar el tema gràfego su cualsiasi conputer, ma no zontarlo ai preferìi, parché el so contegnùo no’l vegnarà ajornà e el podarìa èsar cançełà pì vanti.\n\nTe dovarìsi estrar el contegnùo de l’archivio tar inte ła carteła skins de ła to instałasion MediaWiki. Par ezénpio, su un sistema de tipo Unix:\n\n<pre>\ntar -xzf $5 -C /var/www/mediawiki/skins\n</pre>\n\nSu Windows, te połi doparar [http://www.7-zip.org/ 7-zip] par estrar i file.\n\nSe ła to wiki ła xe su un server remoto, estrai i file inte na carteła tenporànea sul to conputer locałe e po carega '''tuti''' i file estrati inte ła carteła skins sul server.\n\nDopo aver estrato i file, te gavarè da rejestrar el tema gràfego in LocalSettings.php. Ła documentasion del tema gràfego ła dovarìa gaver łe istrusion su come far.\n\nSe te ghe domande su sto sistema de distribusion dei temi gràfeghi, va su [[Extension talk:ExtensionDistributor]].",
 	"extdist-want-more-extensions": "Toli n'antra estension",
-	"extdist-tar-error": "El Tar el gà ritornà el seguente còdese de uscita $1:"
+	"extdist-want-more-skins": "Otien n’altro tema gràfego",
+	"extdist-goto-extensions-page": "Torna a ła pàjina de l’estension '''$1'''.",
+	"extdist-goto-skins-page": "Torna a ła pàjina del tema gràfego '''$1'''.",
+	"extdist-tar-error": "Inposìbiłe recuperar l’URL de l’archivio da l’API de l’archivio.",
+	"extdist-no-branches": "Inposìbiłe recuperar informasion su nissun ramo.",
+	"extdist-popular-extensions": "{{PLURAL:$1|Ła $1 estension pì descargà|Łe $1 estension pì descargà}}:",
+	"extdist-popular-skins": "{{PLURAL:$1|El $1 tema gràfego pì descargà|I $1 temi gràfeghi pì descargà}}:",
+	"extdist-branch-alpha": "master (ùltema version de zvełupo)",
+	"extdist-branch-candidate": "$1 (pròsema candidata stàbiłe)",
+	"extdist-branch-stable": "$1 (ùltemo MediaWiki stàbiłe)"
 }
