@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+extdistrepos-summary": "ExtensionDistributor ولوں تعاون یافتہ ذخائر دی فہرست واپس کریندے",
+	"apihelp-query+extdistrepos-example-1": "ذخائر دی فہرست",
+	"apihelp-query+extdistbranches-summary": "ExtensionDistributor ولوں تعاون یافتہ کہیں ذخیرے کیتے شاخاں دی فہرست واپس کریندے",
+	"apihelp-query+extdistbranches-param-skins": "او سکنز جنھاں کیتے شاخاں گھݨیاں ہن",
+	"apihelp-query+extdistbranches-param-exts": "او ایکسٹینشنز جنھاں کیتے شاخاں گھݨیاں ہن",
+	"apihelp-query+extdistbranches-example-1": "ExtensionDistributor ایکسٹینشن کیتے شاخاں گھنو"
+}
