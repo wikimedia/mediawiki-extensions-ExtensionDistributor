@@ -1,9 +1,39 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"extensiondistributor": "میڈیاویکی توسیع ڈاؤن لوڈ کرو",
+	"skindistributor": "میڈیاویکی سکن ڈاؤن لوڈ کرو",
+	"extensiondistributor-desc": "توسیعات دے سنیپ شاٹ آرکائیوز ونڈݨ کیتے توسیع",
+	"extdist-not-configured": "مہربانی کر کے <code>$wgExtDistAPIConfig</code> ترتیب ݙیو۔",
+	"extdist-list-missing-extensions": "توسیعات دی فہرست نہ گھن سڳے!",
+	"extdist-list-missing-skins": "سکنز دی فہرست نہ گھن سڳے!",
+	"extdist-no-such-extensions": "ایہجی کوئی توسیع \"$1\" کائنی۔",
+	"extdist-no-such-skins": "ایہجی کوئی سکن \"$1\" کائنی۔",
+	"extdist-no-such-version-extensions": "توسیع \"$1\" ورژن \"$2\" وچ موجود کائنی۔",
+	"extdist-no-such-version-skins": "جلد \"$1\" ورژن \"$2\" وچ موجود کائنی۔",
+	"extdist-choose-extensions": "چݨو جو تساں کیہڑی توسیع ڈاؤن لوڈ کرݨ چاہندے ہو:",
+	"extdist-choose-skins": "چݨو جو تساں کیہڑی جلد ڈاؤن لوڈ کرݨ چاہندے ہو:",
 	"extdist-submit-extension": "جاری رکھو",
-	"extdist-submit-version": "جاری رکھو"
+	"extdist-choose-version-extensions": "تساں <b>$1</b> توسیع ڈاؤن لوڈ کریندے پئے ہو۔\n\nآپݨا MediaWiki نسخہ چݨو۔\n\nزیادہ تر توسیعات MediaWiki دے کئی نسخیاں تے کم کریندیاں ہن، تاں جے تساں دا MediaWiki نسخہ اتھاں کائنی، یا تساں کوں تازہ ترین توسیع خصوصیات دی لوڑ ہے، تاں موجودہ نسخہ ورتݨ دی کوشش کرو۔",
+	"extdist-choose-version-skins": "تساں <b>$1</b> جلد ڈاؤن لوڈ کریندے پئے ہو۔\n\nآپݨا MediaWiki نسخہ چݨو۔\n\nزیادہ تر جلداں MediaWiki دے کئی نسخیاں تے کم کریندیاں ہن، تاں جے تساں دا MediaWiki نسخہ اتھاں کائنی، یا تساں کوں تازہ ترین جلد خصوصیات دی لوڑ ہے، تاں موجودہ نسخہ ورتݨ دی کوشش کرو۔",
+	"extdist-no-versions-extensions": "چݨی ڳئی توسیع ($1) کہیں ورژن وچ دستیاب کائنی!",
+	"extdist-no-versions-skins": "چݨی ڳئی جلد ($1) کہیں ورژن وچ دستیاب کائنی!",
+	"extdist-submit-version": "جاری رکھو",
+	"extdist-created-extensions": "MediaWiki <b>$3</b> کیتے <b>$1</b> توسیع دے نسخے <b>$2</b> دا سنیپ شاٹ بݨایا ڳیا ہے۔ تہاڈا ڈاؤن لوڈ 5 سیکنڈ وچ خودکار شروع تھی ونڄݨا چاہیدا ہے۔\n\nایں سنیپ شاٹ دا URL ایہ ہے:\n:$4\nتساں ایں لنک کوں کہیں وی کمپیوٹر تے توسیع ڈاؤن لوڈ کرݨ کیتے ورت سڳدے او، پر مہربانی کر کے ایہنوں بک مارک نہ کرو، کیوں جو ایندا مواد تازہ نئیں کیتا ویسی، تے ایہ بعد وچ مٹایا ونڄ سڳدا ہے۔\n\nتہاکوں tar آرکائیو دا مواد اپݨی MediaWiki تنصیب دی extensions ڈائریکٹری وچ کڈھݨا چاہیدا ہے۔ مثال دے طور تے، Unix جیہے OS تے:\n\n<pre>\ntar -xzf $5 -C /var/www/mediawiki/extensions\n</pre>\n\nWindows تے، تساں فائلاں کڈھݨ کیتے [http://www.7-zip.org/ 7-zip] ورت سڳدے او۔\n\nجے تہاڈی وکی دور دراز سرور تے ہے تاں فائلاں اپݨے مقامی کمپیوٹر تے عارضی ڈائریکٹری وچ کڈھو، تے ول کڈھیاں فائلاں '''ساریاں''' سرور تے extensions ڈائریکٹری وچ اپ لوڈ کرو۔\n\nفائلاں کڈھݨ دے بعد، تہاکوں توسیع LocalSettings.php وچ رجسٹر کرݨا پوسی۔ توسیع دستاویزات وچ ایہ کرݨ دیاں ہدایتاں ہووݨیاں چاہیدیاں ہن۔\n\nجے تہاڈے کول ایں توسیع تقسیم نظام بارے کوئی سوال ہووے تاں مہربانی کر کے [[Extension talk:ExtensionDistributor]] تے ونڄو۔",
+	"extdist-created-skins": "MediaWiki <b>$3</b> کیتے <b>$1</b> سکن دے نسخے <b>$2</b> دا سنیپ شاٹ بݨایا ڳیا ہے۔ تہاڈا ڈاؤن لوڈ 5 سیکنڈ وچ خودکار شروع تھی ونڄݨا چاہیدا ہے۔\n\nایں سنیپ شاٹ دا URL ایہ ہے:\n:$4\nتساں ایں لنک کوں کہیں وی کمپیوٹر تے سکن ڈاؤن لوڈ کرݨ کیتے ورت سڳدے او، پر مہربانی کر کے ایہنوں بک مارک نہ کرو، کیوں جو ایندا مواد تازہ نئیں کیتا ویسی، تے ایہ بعد وچ مٹایا ونڄ سڳدا ہے۔\n\nتہاکوں tar آرکائیو دا مواد اپݨی MediaWiki تنصیب دی skins ڈائریکٹری وچ کڈھݨا چاہیدا ہے۔ مثال دے طور تے، Unix جیہے OS تے:\n\n<pre>\ntar -xzf $5 -C /var/www/mediawiki/skins\n</pre>\n\nWindows تے، تساں فائلاں کڈھݨ کیتے [http://www.7-zip.org/ 7-zip] ورت سڳدے او۔\n\nجے تہاڈی وکی دور دراز سرور تے ہے تاں فائلاں اپݨے مقامی کمپیوٹر تے عارضی ڈائریکٹری وچ کڈھو، تے ول کڈھیاں فائلاں '''ساریاں''' سرور تے skins ڈائریکٹری وچ اپ لوڈ کرو۔\n\nفائلاں کڈھݨ دے بعد، تہاکوں سکن LocalSettings.php وچ رجسٹر کرݨا پوسی۔ سکن دستاویزات وچ ایہ کرݨ دیاں ہدایتاں ہووݨیاں چاہیدیاں ہن۔\n\nجے تہاڈے کول ایں سکن تقسیم نظام بارے کوئی سوال ہووے تاں مہربانی کر کے [[Extension talk:ExtensionDistributor]] تے ونڄو۔",
+	"extdist-want-more-extensions": "ٻئی توسیع گھنو",
+	"extdist-want-more-skins": "ٻئی جلد گھنو",
+	"extdist-goto-extensions-page": "'''$1''' توسیع صفحے تے واپس ونجو۔",
+	"extdist-goto-skins-page": "'''$1''' جلد صفحے تے واپس ونجو۔",
+	"extdist-tar-error": "آرکائیو API توں آرکائیو URL گھنݨ وچ ناکام۔",
+	"extdist-no-branches": "کہیں شاخ بارے معلومات گھنݨ وچ ناکام۔",
+	"extdist-popular-extensions": "ودھ توں ودھ {{PLURAL:$1|$1 ڈاؤن لوڈ کیتی توسیع|$1 ڈاؤن لوڈ کیتیاں توسیعات}}:",
+	"extdist-popular-skins": "ودھ توں ودھ {{PLURAL:$1|$1 ڈاؤن لوڈ کیتی جلد|$1 ڈاؤن لوڈ کیتیاں جلداں}}:",
+	"extdist-branch-alpha": "master (تازہ ترین ترقیاتی ورژن)",
+	"extdist-branch-candidate": "$1 (اگلا مستحکم امیدوار)",
+	"extdist-branch-stable": "$1 (تازہ ترین مستحکم MediaWiki)"
 }
