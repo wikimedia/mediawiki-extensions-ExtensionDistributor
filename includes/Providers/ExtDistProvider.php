@@ -182,13 +182,13 @@ abstract class ExtDistProvider implements LoggerAwareInterface {
 		$confHash = md5( serialize( $branches ) );
 
 		$cache = MediaWikiServices::getInstance()->getMainWANObjectCache();
-		$data = $cache->getWithSetCallback(
-			$cache->makeGlobalKey( "extdist-branches", $this->repoType, $name, $confHash ),
-			$this->getCacheDuration(),
-			function () use ( $name ) {
+		$data = $cache->buildGetWithSetCallback()
+			->globalKey( "extdist-branches", $this->repoType, $name, $confHash )
+			->lifetime( $this->getCacheDuration() )
+			->callback( function () use ( $name ) {
 				return $this->fetchBranches( $name );
-			}
-		);
+			} )
+			->fetch();
 
 		$enabled = [];
 		foreach ( $data as $branch => $sha ) {
@@ -242,13 +242,13 @@ abstract class ExtDistProvider implements LoggerAwareInterface {
 	public function getRepositoryList() {
 		$cache = MediaWikiServices::getInstance()->getMainWANObjectCache();
 
-		return $cache->getWithSetCallback(
-			$cache->makeGlobalKey( "extdist-list", $this->repoType ),
-			$cache::TTL_HOUR,
-			function () {
+		return $cache->buildGetWithSetCallback()
+			->globalKey( "extdist-list", $this->repoType )
+			->keepForAnHour()
+			->callback( function () {
 				return $this->fetchRepositoryList();
-			}
-		);
+			} )
+			->fetch();
 	}
 
 	/**
